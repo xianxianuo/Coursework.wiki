@@ -1,5 +1,3 @@
-# Logging In
-
 To log in as a manager, use the default credentials:
 
 - **Username:** `master`  
