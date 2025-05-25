@@ -13,3 +13,11 @@ if (login == "master" && password == "master")
     admin.ShowDialog();
     return;
 }
+```
+
+To add more such users, use the separator:
+
+```csharp
+if (login == "master" && password == "master" ||
+    login == "master2" && password == "master2")
+```
